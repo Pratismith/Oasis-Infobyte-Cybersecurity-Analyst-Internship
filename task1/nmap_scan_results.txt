@@ -1,0 +1,11 @@
+# Nmap 7.95 scan initiated Thu Oct  2 135445 2025 as usrlibnmapnmap --privileged -oN nmap_scan_results.txt 172.67.194.130
+Nmap scan report for 172.67.194.130
+Host is up (0.11s latency).
+Not shown 996 filtered tcp ports (no-response)
+PORT     STATE SERVICE
+80tcp   open  http
+443tcp  open  https
+8080tcp open  http-proxy
+8443tcp open  https-alt
+
+# Nmap done at Thu Oct  2 135505 2025 -- 1 IP address (1 host up) scanned in 20.35 seconds
